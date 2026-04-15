@@ -1,0 +1,2 @@
+# trendy-store
+first projects
